@@ -1,0 +1,300 @@
+{
+  "accounts": [
+    {
+      "id": "a1",
+      "username": "alex_insta",
+      "password": "pass1",
+      "displayName": "Alex",
+      "bio": "Music and coffee",
+      "following": [
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6"
+      ],
+      "followers": [
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6"
+      ]
+    },
+    {
+      "id": "a2",
+      "username": "sam_smiles",
+      "password": "pass2",
+      "displayName": "Sam",
+      "bio": "Photography",
+      "following": [
+        "a1",
+        "a3",
+        "a4",
+        "a5",
+        "a6"
+      ],
+      "followers": [
+        "a1",
+        "a3",
+        "a4",
+        "a5",
+        "a6"
+      ]
+    },
+    {
+      "id": "a3",
+      "username": "maya_writes",
+      "password": "pass3",
+      "displayName": "Maya",
+      "bio": "Poet & coder",
+      "following": [
+        "a1",
+        "a2",
+        "a4",
+        "a5",
+        "a6"
+      ],
+      "followers": [
+        "a1",
+        "a2",
+        "a4",
+        "a5",
+        "a6"
+      ]
+    },
+    {
+      "id": "a4",
+      "username": "liam_feels",
+      "password": "pass4",
+      "displayName": "Liam",
+      "bio": "Traveler",
+      "following": [
+        "a1",
+        "a2",
+        "a3",
+        "a5",
+        "a6"
+      ],
+      "followers": [
+        "a1",
+        "a2",
+        "a3",
+        "a5",
+        "a6"
+      ]
+    },
+    {
+      "id": "a5",
+      "username": "friend5",
+      "password": "pass5",
+      "displayName": "Friend5",
+      "bio": "",
+      "following": [
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a6"
+      ],
+      "followers": [
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a6"
+      ]
+    },
+    {
+      "id": "a6",
+      "username": "friend6",
+      "password": "pass6",
+      "displayName": "Friend6",
+      "bio": "",
+      "following": [
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5"
+      ],
+      "followers": [
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "p1",
+      "ownerId": "a1",
+      "image": "/uploads/a1_1.jpg",
+      "caption": "sunny day ??",
+      "moodTag": "happy",
+      "comments": []
+    },
+    {
+      "id": "p2",
+      "ownerId": "a1",
+      "image": "/uploads/a1_2.jpg",
+      "caption": "rainy thoughts",
+      "moodTag": "sad",
+      "comments": []
+    },
+    {
+      "id": "p3",
+      "ownerId": "a2",
+      "image": "/uploads/a2_1.jpg",
+      "caption": "golden hour",
+      "moodTag": "happy",
+      "comments": []
+    },
+    {
+      "id": "p4",
+      "ownerId": "a2",
+      "image": "/uploads/a2_2.jpg",
+      "caption": "in my feels",
+      "moodTag": "anxious",
+      "comments": []
+    },
+    {
+      "id": "p5",
+      "ownerId": "a3",
+      "image": "/uploads/a3_1.jpg",
+      "caption": "quiet mornings",
+      "moodTag": "calm",
+      "comments": []
+    },
+    {
+      "id": "p6",
+      "ownerId": "a3",
+      "image": "/uploads/a3_2.jpg",
+      "caption": "lost in thought",
+      "moodTag": "sad",
+      "comments": []
+    },
+    {
+      "id": "p7",
+      "ownerId": "a4",
+      "image": "/uploads/a4_1.jpg",
+      "caption": "adventure time",
+      "moodTag": "excited",
+      "comments": []
+    },
+    {
+      "id": "p8",
+      "ownerId": "a4",
+      "image": "/uploads/a4_2.jpg",
+      "caption": "first steps",
+      "moodTag": "happy",
+      "comments": [
+        {
+          "id": "c1762325481709",
+          "userId": "a2",
+          "text": "hey",
+          "createdAt": "2025-11-05T06:51:21.709Z"
+        },
+        {
+          "id": "c1762325487259",
+          "userId": "a2",
+          "text": "im sad",
+          "createdAt": "2025-11-05T06:51:27.259Z"
+        }
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "id": "m1",
+      "from": "a2",
+      "to": "a1",
+      "text": "Hey Alex! How are you?",
+      "createdAt": "2025-01-01T10:00:00.000Z"
+    },
+    {
+      "id": "m1762325260157",
+      "from": "a2",
+      "to": "a3",
+      "text": "heyy",
+      "createdAt": "2025-11-05T06:47:40.157Z"
+    },
+    {
+      "id": "m1762325269199",
+      "from": "a2",
+      "to": "a3",
+      "text": "hello",
+      "createdAt": "2025-11-05T06:47:49.199Z"
+    },
+    {
+      "id": "m1762325899451",
+      "from": "a1",
+      "to": "a2",
+      "text": "hi im good",
+      "createdAt": "2025-11-05T06:58:19.451Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1762325487259",
+      "userId": "a2",
+      "message": "Hey � I noticed your recent comments and I just wanted to check in. Are you doing okay? Would you like to talk to a human counselor?",
+      "createdAt": "2025-11-05T06:51:27.259Z",
+      "read": true
+    }
+  ],
+  "activity": [
+    {
+      "id": "act1762325260157",
+      "userId": "a2",
+      "type": "message_sent",
+      "detail": {
+        "to": "a3",
+        "text": "heyy"
+      },
+      "createdAt": "2025-11-05T06:47:40.157Z"
+    },
+    {
+      "id": "act1762325269199",
+      "userId": "a2",
+      "type": "message_sent",
+      "detail": {
+        "to": "a3",
+        "text": "hello"
+      },
+      "createdAt": "2025-11-05T06:47:49.199Z"
+    },
+    {
+      "id": "act1762325481709",
+      "userId": "a2",
+      "type": "comment",
+      "detail": {
+        "postId": "p8",
+        "text": "hey"
+      },
+      "createdAt": "2025-11-05T06:51:21.709Z"
+    },
+    {
+      "id": "act1762325487259",
+      "userId": "a2",
+      "type": "comment",
+      "detail": {
+        "postId": "p8",
+        "text": "im sad"
+      },
+      "createdAt": "2025-11-05T06:51:27.259Z"
+    },
+    {
+      "id": "act1762325899452",
+      "userId": "a1",
+      "type": "message_sent",
+      "detail": {
+        "to": "a2",
+        "text": "hi im good"
+      },
+      "createdAt": "2025-11-05T06:58:19.452Z"
+    }
+  ]
+}
